@@ -12,7 +12,7 @@ jobs:
   licenses:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Run Syft to enumerate package licenses
         uses: anchore/sbom-action@v0
